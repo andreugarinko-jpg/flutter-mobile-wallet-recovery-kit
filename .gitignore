@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.dart_tool/
+.pub-cache/
+build/
+coverage/
+node_modules/
+artifacts/private/
+research/
+*.key
+*.pem
+*keypair*.json
+submission-private.*
