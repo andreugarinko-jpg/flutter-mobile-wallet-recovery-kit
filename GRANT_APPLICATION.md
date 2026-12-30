@@ -1,6 +1,6 @@
 # Solana Mobile Builder Grants Application
 
-Prepared for submission. Submission is not confirmed until the official form returns an acknowledgement.
+Submitted to Solana Mobile Builder Grants on 2026-12-30. The official Airtable form acknowledged receipt. This document records the proposed scope and applicant information; it is not a funding award or executed delivery agreement. See [the submission record](docs/SUBMISSION.md).
 
 Project repository: https://github.com/andreugarinko-jpg/flutter-mobile-wallet-recovery-kit
 

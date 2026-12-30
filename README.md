@@ -4,6 +4,8 @@ Proposed open-source Android test harness for Flutter apps integrating Solana Mo
 
 **Status: grant proposal and public-source coverage audit. No Flutter implementation, Solana transaction execution, device compatibility, adoption, or independent review is claimed by this repository.**
 
+The Solana Mobile Builder Grants application was submitted on 2026-12-30 and the official form acknowledged receipt. See the [submission record](docs/SUBMISSION.md). No grant award or funding decision is claimed.
+
 The proposed request is **USD 30,000**, delivered over **10 calendar weeks** from an agreed start. Original work will use the MIT license. The proposal targets Solana Mobile Builder Grants and complements existing SDKs and official test wallets.
 
 **Need validation:** public reports support the problem category, but external demand for this separate Flutter harness is not established. The [need assessment](docs/NEED_ASSESSMENT.md) recommends a current-version reproduction, intended-user feedback, and an overlap check before a full implementation commitment. The scenario count and budget remain proposal assumptions.
