@@ -6,6 +6,8 @@ Proposed open-source Android test harness for Flutter apps integrating Solana Mo
 
 The proposed request is **USD 30,000**, delivered over **10 calendar weeks** from an agreed start. Original work will use the MIT license. The proposal targets Solana Mobile Builder Grants and complements existing SDKs and official test wallets.
 
+**Need validation:** public reports support the problem category, but external demand for this separate Flutter harness is not established. The [need assessment](docs/NEED_ASSESSMENT.md) recommends a current-version reproduction, intended-user feedback, and an overlap check before a full implementation commitment. The scenario count and budget remain proposal assumptions.
+
 ## The concrete problem
 
 A wallet request may be interrupted while an Android app is backgrounded or recreated. After restart, a missing response does not establish that a payment failed. An app that automatically starts a new payment can create a second economic action.
@@ -34,6 +36,7 @@ The applicant's separate [New L1 Integration Doctor prototype](https://github.co
 - [Technical scope and limits](docs/TECHNICAL_SCOPE.md)
 - [Sixteen proposed scenarios](docs/SCENARIO_CATALOGUE.md)
 - [Public-source coverage audit](docs/UPSTREAM_AUDIT.md)
+- [Need assessment and validation gate](docs/NEED_ASSESSMENT.md)
 - [Sources and verification status](docs/SOURCES.md)
 
 ## Contact

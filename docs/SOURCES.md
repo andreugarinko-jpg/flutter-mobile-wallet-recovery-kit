@@ -13,7 +13,15 @@ Reviewed 2026-12-30. Sources support the proposal and recorded overlap; they do 
 
 The official site identifies mobile-first Android UX, Mobile Wallet Adapter/Seed Vault use, delivery ability, scope/milestones, budget, and public benefit as evaluation criteria. It permits individual applicants and tooling proposals. No universal grant amount or acceptance probability is verified. The $30,000 amount is this proposal's budget.
 
-The form was subsequently opened in a live browser. It provides a Developer Tooling category, a $20001–$30,000 amount range, and a status for projects whose build is contingent on grant funding. It also states that clicking Submit accepts its linked Terms of Service, acknowledges its Privacy Policy, and agrees to application-related contact. Final consent and a submission acknowledgement must be verified separately. The RFP records remain unverified; no RFP endorsement or completed submission is claimed.
+The form was subsequently opened in a live browser. It provides a Developer Tooling category, a $20001–$30,000 amount range, and a status for projects whose build is contingent on grant funding. It also states that clicking Submit accepts its linked Terms of Service, acknowledges its Privacy Policy, and agrees to application-related contact. Final consent and a submission acknowledgement must be verified separately. The linked RFP catalogue was opened later and displayed that its private share link was no longer available. No current RFP endorsement or completed submission is claimed.
+
+## Need evidence
+
+- Historical FlutterActivity transaction-result report, now closed: https://github.com/solana-mobile/mobile-wallet-adapter/issues/1202
+- Web/React connection-state report with a recorded dependency fix: https://github.com/solana-mobile/mobile-wallet-adapter/issues/1086
+- Repeated handoff instability report from a React Native client, closed as not planned: https://github.com/solana-mobile/mobile-wallet-adapter/issues/1578
+
+These are reports with different platforms, dates, and statuses, not independent reproductions of a current Flutter defect. Their limits and the recommended demand-validation gate are recorded in [NEED_ASSESSMENT.md](NEED_ASSESSMENT.md).
 
 ## Technical references
 
